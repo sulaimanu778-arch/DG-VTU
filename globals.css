@@ -1,0 +1,12 @@
+body{margin:0;background:#F6F8F7;color:#2B2F33;font-family:Inter,Arial,sans-serif}
+main{max-width:480px;margin:0 auto;padding:24px 20px;display:flex;flex-direction:column;gap:14px}
+h1{margin:0;font-size:24px}
+.card{background:#fff;border-radius:12px;padding:14px;display:flex;flex-direction:column;gap:10px}
+.wallet{background:#0070A8;color:#fff}
+input,select{height:48px;border:1px solid #BFCBC6;border-radius:10px;padding:0 12px;font-size:16px;background:#fff;font-family:inherit}
+button{height:48px;border:0;border-radius:10px;background:#0070A8;color:#fff;font-size:16px;font-weight:600;cursor:pointer;font-family:inherit}
+.wallet button{background:#fff;color:#0070A8}
+button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #2B2F33;outline-offset:2px}
+.row{display:flex;justify-content:space-between;font-size:14px;padding:6px 0;border-bottom:1px solid #EEF2F0}
+.muted{font-size:13px;color:#55655E}
+.logo{height:56px;width:auto;align-self:flex-start}
